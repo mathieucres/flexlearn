@@ -99,7 +99,8 @@
 
 <header class="nav">
   <a class="brand" href="../index.html"><svg class="logo" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M4 4h12v12H4z"/><path d="M16 16h12v12H16z"/><path d="M16 4h12L16 16z"/></svg>Flex learn</a>
-  <nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" onclick="var o=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+  <nav id="menu">
     <a href="../ia-locale.html">IA locale</a>
     <a href="../audit-ia.html">Audit IA</a>
     <a href="../automatisation-ia.html">Automatisation</a>
@@ -110,18 +111,17 @@
 
 <main>
 <section class="hero small hero-robot">
+  <a class="robot" href="#villes" title="Voir les groupes par ville">
+    <picture>
+      <source srcset="club-ia-robot.png" media="(prefers-reduced-motion: reduce)">
+      <img src="club-ia-robot.gif" width="240" height="225" alt="Petit robot du Club IA qui fait coucou">
+    </picture>
+  </a>
   <div>
     <p class="eyebrow">Club IA</p>
     <h1>Échanger sur l'IA, entre pros, près de chez vous.</h1>
     <p class="lead">Une communauté WhatsApp gratuite et ouverte à tous, organisée en groupes par ville : astuces, outils, retours d'expérience et questions concrètes.</p>
   </div>
-  <a class="robot" href="#villes" title="Choisir mon groupe">
-    <picture>
-      <source srcset="club-ia-robot.png" media="(prefers-reduced-motion: reduce)">
-      <img src="club-ia-robot.gif" width="240" height="225" alt="Petit robot du Club IA qui fait coucou">
-    </picture>
-    <span>Coucou ! Choisissez votre ville ↓</span>
-  </a>
 </section>
 
 <section id="villes">
