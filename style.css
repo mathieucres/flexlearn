@@ -67,3 +67,9 @@ footer a:hover{text-decoration:underline}
 .citylist a{display:block;padding:18px 0;font-size:20px;text-decoration:none;font-weight:500}
 .citylist a:hover{text-decoration:underline}
 @media (max-width:820px){.two{grid-template-columns:1fr;gap:40px}}
+.hero-robot{display:grid;grid-template-columns:1fr auto;align-items:end;gap:48px}
+.robot{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:#000}
+.robot img{display:block;width:240px;height:auto}
+.robot span{font-size:14px;border:1px solid #000;border-radius:999px;padding:6px 14px;transition:background .2s,color .2s}
+.robot:hover span{background:#000;color:#fff}
+@media (max-width:820px){.hero-robot{grid-template-columns:1fr;gap:24px}.robot{flex-direction:row;gap:14px;align-items:center}.robot img{width:120px}}
