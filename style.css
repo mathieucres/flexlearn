@@ -100,3 +100,6 @@ footer a:hover{text-decoration:underline}
 .fixed-list span{color:#555;text-align:right}
 @media (max-width:820px){.offers{grid-template-columns:1fr}.fixed-list a{flex-direction:column;gap:4px}.fixed-list span{text-align:left}}
 .offers-note{font-size:14px;color:#666;margin:-40px max(6vw,calc((100vw - 1100px)/2)) 0;padding:0}
+.offer h2 .dur{font-weight:400;color:#777;white-space:nowrap}
+.offer h2{line-height:1.25;min-height:2.5em}
+@media (max-width:820px){.offer h2{min-height:0}}
