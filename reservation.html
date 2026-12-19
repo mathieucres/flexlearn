@@ -111,6 +111,8 @@
   var src='https://tally.so/embed/rDKRbL?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1';
   if(o && map[o]) src+='&offre='+encodeURIComponent(map[o]);
   var f=document.getElementById('tally'); f.setAttribute('data-tally-src',src);
+  /* embed.js recopie les paramètres de la page : on retire le code court pour garder l'intitulé exact */
+  if(o && history.replaceState) history.replaceState(null,'',location.pathname);
   var s=document.createElement('script'); s.src='https://tally.so/widgets/embed.js';
   s.onload=function(){ if(window.Tally) Tally.loadEmbeds(); else f.src=src; };
   s.onerror=function(){ f.src=src; };
