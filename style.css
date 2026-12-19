@@ -69,7 +69,7 @@ footer a:hover{text-decoration:underline}
 .faq summary{cursor:pointer;font-weight:600;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";float:right;font-weight:400}
-.faq details[open] summary::after{content:"–"}
+.faq details[open] summary::after{content:"−"}
 .faq details p{margin-top:12px;color:#333}
 .faq h2{margin-bottom:24px}
 .citylist{list-style:none;margin-top:28px;border-top:1px solid #e5e5e5;max-width:760px}
