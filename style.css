@@ -124,3 +124,4 @@ footer a:hover{text-decoration:underline}
 .booking label.consent{display:block;font-weight:400}
 .booking label.consent input{margin:0 8px 0 0;vertical-align:-2px}
 .btn.btn-dark{background:#000;color:#fff}.btn.btn-dark:hover{background:#fff;color:#000}
+.hero.small + .booking{padding-top:0}
